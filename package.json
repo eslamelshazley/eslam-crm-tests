@@ -1,0 +1,17 @@
+{
+  "name": "eslam-crm-e2e",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Playwright end-to-end tests for the brokerage CRM",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "E2E_HEADED=1 playwright test",
+    "report": "playwright show-report e2e-report/html",
+    "install:browsers": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "typescript": "^5.6.3",
+    "@types/node": "^22.10.2"
+  }
+}

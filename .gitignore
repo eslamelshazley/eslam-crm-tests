@@ -1,0 +1,6 @@
+node_modules/
+.env
+.auth/
+e2e-report/
+test-results/
+*.log
